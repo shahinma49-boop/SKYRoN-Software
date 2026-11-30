@@ -179,7 +179,7 @@
     const footer=$('.site-footer');if(!footer)return;
     $('#creators')?.remove(); $$('.creator-nav').forEach(x=>x.remove());
     const footerMark=$('.footer-top .brand-mark',footer);
-    if(footerMark?.tagName.toLowerCase()==='svg'){const img=document.createElement('img');img.className='brand-mark';img.src='assets/skyron-app-icon.png';img.width=40;img.height=40;img.alt='';img.loading='lazy';footerMark.replaceWith(img)}
+    if(footerMark?.tagName.toLowerCase()==='svg'){const img=document.createElement('img');img.className='brand-mark';img.src='assets/skyron-logo-optimized.webp';img.width=40;img.height=40;img.alt='';img.loading='lazy';footerMark.replaceWith(img)}
     const section=document.createElement('section');section.id='creators';section.className='creators-section';
     const wrap=document.createElement('div');wrap.className='container creators-inner';
     const heading=document.createElement('div');heading.className='creators-heading';const eyebrow=document.createElement('span');eyebrow.className='section-number mono';eyebrow.textContent=tr('creators');const h=document.createElement('h2');h.textContent=tr('creatorsTitle');const p=document.createElement('p');p.textContent=tr('creatorsIntro');heading.append(eyebrow,h,p);
