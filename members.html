@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f5f2">
+  <title>Members | SKYRoN</title>
+  <link rel="icon" href="assets/skyron-brand-icon.png" type="image/png">
+  <link rel="stylesheet" href="members.css">
+  <script defer src="members.js"></script>
+</head>
+<body>
+  <header class="member-header">
+    <a class="brand" href="./" aria-label="SKYRoN">
+      <img src="assets/skyron-logo-optimized.webp" width="40" height="40" alt="">
+      <span>SKYRoN<small>STRUCTURAL ENGINEERING</small></span>
+    </a>
+    <div class="header-controls">
+      <button id="themeSwitch" class="icon-button" type="button" aria-label="Switch appearance" title="Appearance">◐</button>
+      <button id="languageSwitch" class="language-button" type="button" aria-label="تغییر زبان به فارسی">فا</button>
+      <a class="back-link" href="./" data-copy="back">Back to site <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="member-main">
+    <section class="member-intro" aria-labelledby="introTitle">
+      <span class="eyebrow" data-copy="eyebrow">YOUR SKYRON WORKSPACE</span>
+      <h1 id="introTitle" data-copy="headline">Your engineering workspace starts here.</h1>
+      <p data-copy="intro">A home for your SKYRoN account and access, coming soon.</p>
+      <div class="intro-mark" aria-hidden="true"><img src="assets/skyron-brand-icon.png" width="100" height="100" alt=""></div>
+    </section>
+
+    <section class="member-card" aria-labelledby="cardTitle">
+      <div class="card-heading"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1.5a7 7 0 0 1 14 0V20"/></svg></span><span data-copy="area">MEMBER AREA</span></div>
+      <h2 id="cardTitle" data-copy="welcome">Welcome to SKYRoN</h2>
+      <p class="card-description" data-copy="description">Your account will bring your access together in one place.</p>
+      <div class="availability" role="status"><span class="status-dot"></span><span data-copy="unavailable">Accounts are coming soon. Sign-in and registration are not yet available.</span></div>
+      <div class="member-tabs" role="tablist" aria-label="Account options" data-copy-aria="tabLabel">
+        <button type="button" id="loginTab" role="tab" aria-selected="true" aria-controls="accountPanel" data-copy="login">Sign in</button>
+        <button type="button" id="registerTab" role="tab" aria-selected="false" aria-controls="accountPanel" tabindex="-1" data-copy="register">Create account</button>
+      </div>
+      <div id="accountPanel" role="tabpanel" aria-labelledby="loginTab">
+        <label for="memberEmail" data-copy="email">Email address</label>
+        <input id="memberEmail" type="email" autocomplete="off" placeholder="you@example.com" dir="ltr">
+        <label for="memberPassword" data-copy="password">Password</label>
+        <input id="memberPassword" type="password" autocomplete="new-password" data-copy-placeholder="passwordPlaceholder" placeholder="Enter your password">
+        <button id="submitButton" class="member-submit" type="button" disabled data-copy="loginButton">Sign in · Coming soon</button>
+      </div>
+      <p class="privacy-note" data-copy="privacy">This is a preview. Information entered here is not submitted or saved by the site.</p>
+      <a class="trial-link" href="./#access" data-copy="trial">Request a 14-day trial <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="member-footer"><span>© 2026 SKYRoN</span><span data-copy="footer">Structural engineering software for Windows</span></footer>
+</body>
+</html>

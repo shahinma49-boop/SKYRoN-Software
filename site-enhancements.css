@@ -7,3 +7,11 @@
 .plant-module-links{display:flex;flex-wrap:wrap;gap:6px}
 
 .creator-contacts{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:5px}.creator-contacts a{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:10px;text-decoration:none}.creator-contacts a:hover{text-decoration:underline}.creator-contacts svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.creator-contacts a:last-child svg{fill:currentColor;stroke:none}
+.footer-bottom{flex-wrap:wrap}.footer-bottom .social-link{display:inline-flex;align-items:center;gap:6px}.footer-bottom .social-link svg{width:16px;height:16px;fill:currentColor;flex:none}
+.creator-photo{display:block;width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:center 30%;border:1px solid var(--line-strong)}
+.hero-layout>.plant-sector-panel{position:static;grid-column:2;justify-self:start;align-self:start;max-width:100%;margin-top:-13px}
+.social-links{display:flex;align-items:center;flex-wrap:wrap;gap:14px;scroll-margin-top:calc(var(--header) + 18px)}.social-links .social-link{display:inline-flex;align-items:center;gap:6px;font-size:11px}.social-links svg{width:20px;height:20px;flex:none}.social-links [data-social="linkedin"]{color:#0a66c2}.social-links [data-social="linkedin"] svg{fill:#0a66c2}.social-links [data-social="youtube"]{color:#ff0000}.social-links [data-social="youtube"] svg{fill:#ff0000}.social-links [data-social="instagram"]{color:#d62976}.social-links [data-social="instagram"] svg{fill:url(#instagram-gradient)}
+@media(max-width:700px){.hero-layout>.plant-sector-panel{align-self:flex-start;margin-top:0}.footer-top{flex-wrap:wrap}.social-links{width:100%}}
+.social-links [data-social="aparat"]{color:#ed145b}.social-links [data-social="aparat"] svg{fill:#ed145b}
+.member-link,.mobile-member-link{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:11px;color:var(--text)}.member-link svg,.mobile-member-link svg{width:19px;height:19px;flex:none}.member-link:hover,.mobile-member-link:hover{color:var(--accent)}
+@media(max-width:700px){.member-link{display:none}.mobile-member-link{display:flex!important}}
