@@ -100,8 +100,12 @@
 
   Object.assign(en, {"existingDownload":"Standalone Windows installer coming soon","updateDownload":"Existing users: download the signed update package","installerUnavailable":"Windows installer distribution is being prepared.","machineLabel":"SKYRoN Machine ID (from the activation window)","machinePlaceholder":"Paste your Machine ID here","machineHelp":"Open SKYRoN. In the activation window, click Copy next to Machine ID, then paste it here.","pricingNote":"Annual subscription price: coming soon.","supportTitle":"Software compatibility","supportNote":"SAP2000 → SAFE transfer active · ETABS integration is in development.","feedbackTitle":"Have an idea to make SKYRoN more useful?","feedbackCopy":"Suggest a practical tool, a new feature, or a way to improve your workflow. If your suggestion is reviewed and added to SKYRoN, you’ll receive three months of free subscription.","feedbackCta":"Share an idea with Shahin","companyLinkedin":"SKYRoN on LinkedIn ↗"});
   Object.assign(fa, {"machineError":"شناسهٔ دستگاه را از پنجرهٔ فعال‌سازی بنویس.","successTitle":"درخواستت رسید.","successText":"ممنون! بعد از بررسی درخواست و شناسهٔ دستگاه، برای هماهنگی لایسنس ایمیل می‌زنم.","feedbackCopy":"اگر ابزار کاربردی، قابلیت تازه یا راهی برای ساده‌ترشدن کار با نرم‌افزار به ذهنت می‌رسد، برایم بنویس. پیشنهادهایی که پس از بررسی به SKYRoN اضافه شوند، سه ماه اشتراک رایگان دارند.","feedbackTitle":"برای بهتر شدن SKYRoN ایده‌ای داری؟","feedbackCta":"فرستادن پیشنهاد برای شاهین","pricingNote":"قیمت اشتراک سالانه به‌زودی اعلام می‌شود.","companyLinkedin":"لینکدین SKYRoN ↗"});
-  en.heroDescription = 'SKYRoN is structural engineering software for Windows, bringing together tools for reviewing and transferring reactions from SAP2000 to SAFE and working with tank ring-wall foundations.';
-  fa.heroDescription = 'SKYRoN (اسکایرون) نرم‌افزار ویندوزی مهندسی سازه است که ابزارهای طراحی را کنار هم می‌آورد؛ از بررسی و انتقال واکنش‌ها از SAP2000 به SAFE تا کار با فونداسیون حلقوی مخازن.';
+  en.heroDescription = 'SKYRoN brings steel frame and seismic tools, tank ring-wall foundations, SAP2000-to-SAFE reaction transfer, connections and an AI assistant together in one Windows workspace.';
+  fa.heroDescription = 'SKYRoN ابزارهای قاب فولادی و تحلیل لرزه‌ای، فونداسیون حلقوی مخازن، انتقال واکنش از SAP2000 به SAFE، اتصالات و دستیار هوشمند را در یک محیط ویندوزی کنار هم می‌آورد.';
+  en.betaBadge = 'ACCESS REQUESTS';
+  fa.betaBadge = 'درخواست دسترسی';
+  en.memberLogin = 'Member Login';
+  fa.memberLogin = 'ورود اعضا';
   let activeModule = null;
   let submitting = false;
   let attempted = false;
@@ -159,7 +163,7 @@
     menuButton.setAttribute('aria-expanded', String(open));
     menuButton.setAttribute('aria-label', t(open ? 'menuClose' : 'menuOpen'));
   });
-  $$('a', menu).forEach(link => link.addEventListener('click', closeMenu));
+  menu.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
   document.addEventListener('click', e => { if (!menu.hidden && !$('.site-header').contains(e.target)) closeMenu(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { closeMenu(); menuButton.focus(); } });
   window.matchMedia('(min-width: 701px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
@@ -388,6 +392,5 @@
   Object.assign(en, {feedbackTitle:'Have an idea to make SKYRoN more useful?',feedbackCopy:'Suggest a practical tool, a new feature, or a way to improve your workflow. If your suggestion is reviewed and added to SKYRoN, you’ll receive three months of free subscription.',feedbackCta:'Share an idea with Shahin',companyLinkedin:'SKYRoN on LinkedIn ↗'});
   Object.assign(fa, {feedbackTitle:'برای بهتر شدن SKYRoN ایده‌ای داری؟',feedbackCopy:'اگر ابزار کاربردی، قابلیت تازه یا راهی برای ساده‌ترشدن کار با نرم‌افزار به ذهنت می‌رسد، برایم بنویس. پیشنهادهایی که پس از بررسی به SKYRoN اضافه شوند، سه ماه اشتراک رایگان دارند.',feedbackCta:'فرستادن پیشنهاد برای شاهین',companyLinkedin:'لینکدین SKYRoN ↗'});
   applyLanguage(initialLanguage);
-  $('#year').textContent = String(new Date().getFullYear());
 
 })();

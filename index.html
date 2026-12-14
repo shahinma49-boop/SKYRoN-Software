@@ -27,8 +27,8 @@
   <link rel="preload" href="assets/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js?v=6"></script>
-  <link rel="stylesheet" href="site-enhancements.css?v=5">
+  <script defer src="app.js?v=9"></script>
+  <link rel="stylesheet" href="site-enhancements.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">رفتن به محتوای اصلی</a>
@@ -58,6 +58,7 @@
         <a href="#workspace" data-i18n="navWorkspace">محیط نرم‌افزار</a>
       </nav>
       <div class="header-actions">
+        <a class="member-link" href="members.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1.5a7 7 0 0 1 14 0V20"/></svg><span data-i18n="memberLogin">ورود اعضا</span></a>
         <button class="language-switch" id="themeSwitch" type="button" aria-label="Switch to dark theme" title="Appearance">◐</button>
         <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch to Persian"><svg class="icon"><use href="#globe"/></svg><span id="languageLabel">فا</span></button>
         <a class="button button-small button-light header-cta" href="#access"><span data-i18n="navAccess">درخواست دسترسی</span><svg class="icon directional"><use href="#diagonal"/></svg></a>
@@ -65,7 +66,7 @@
       </div>
     </div>
     <nav class="mobile-menu" id="mobileMenu" hidden aria-label="منوی موبایل" data-i18n-aria="navLabel">
-      <a href="#modules" data-i18n="navModules">ماژول‌ها</a><a href="#workflow" data-i18n="navWorkflow">جریان کار</a><a href="#workspace" data-i18n="navWorkspace">محیط نرم‌افزار</a><a href="#access" data-i18n="navAccess">درخواست دسترسی</a>
+      <a href="#modules" data-i18n="navModules">ماژول‌ها</a><a href="#workflow" data-i18n="navWorkflow">جریان کار</a><a href="#workspace" data-i18n="navWorkspace">محیط نرم‌افزار</a><a href="#access" data-i18n="navAccess">درخواست دسترسی</a><a class="mobile-member-link" href="members.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1.5a7 7 0 0 1 14 0V20"/></svg><span data-i18n="memberLogin">ورود اعضا</span></a>
     </nav>
   </header>
 
@@ -76,9 +77,9 @@
         <div class="hero-copy">
           <div class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">ابزارهای مستقل. تفکر یکپارچه.</span></div>
           <h1><span data-i18n="heroLine1">مهندسی،</span><br><span class="accent-text" data-i18n="heroLine2">با جریانِ روشن‌تر.</span></h1>
-          <p class="hero-description" data-i18n="heroDescription">SKYRoN (اسکایرون) نرم‌افزار ویندوزی مهندسی سازه است که ابزارهای طراحی را کنار هم می‌آورد؛ از بررسی و انتقال واکنش‌ها از SAP2000 به SAFE تا کار با فونداسیون حلقوی مخازن.</p>
+          <p class="hero-description" data-i18n="heroDescription">SKYRoN ابزارهای قاب فولادی و تحلیل لرزه‌ای، فونداسیون حلقوی مخازن، انتقال واکنش از SAP2000 به SAFE، اتصالات و دستیار هوشمند را در یک محیط ویندوزی کنار هم می‌آورد.</p>
           <div class="hero-actions"><a class="button button-accent" href="#access"><span data-i18n="heroCta">درخواست بتای ۱۴روزه</span><svg class="icon directional"><use href="#diagonal"/></svg></a><a class="text-link" href="#modules"><span data-i18n="heroSecondary">کشف ماژول‌ها</span><svg class="icon"><use href="#down"/></svg></a></div>
-          <div class="hero-platform"><svg class="icon windows-icon"><use href="#windows"/></svg><span data-i18n="heroPlatform">نرم‌افزار دسکتاپ ویندوز</span><span class="tiny-separator"></span><span class="mono" dir="ltr">v2.2.1</span></div>
+          <div class="hero-platform"><svg class="icon windows-icon"><use href="#windows"/></svg><span data-i18n="heroPlatform">نرم‌افزار دسکتاپ ویندوز</span><span class="tiny-separator"></span><span class="mono" dir="ltr">v3.1.0</span></div>
         </div>
         <div class="hero-visual" id="heroVisual" dir="ltr">
           <div class="visual-topline"><span><span class="status-dot"></span>INDUSTRIAL STRUCTURES / S–01</span><span class="visual-3d">SECTORS</span></div>
@@ -142,7 +143,7 @@
     </div></section>
 
     <section class="section access-section" id="access"><div class="container access-layout">
-      <div class="access-copy reveal"><span class="section-number mono">04 / EARLY ACCESS</span><div class="beta-badge"><span class="status-dot"></span><span data-i18n="betaBadge">درخواست دسترسی بتا</span></div><h2><span data-i18n="accessTitle1">با پروژهٔ بعدی،</span><br><span class="accent-text" data-i18n="accessTitle2">شروع کنید.</span></h2><p class="access-description" data-i18n="accessIntro">برای بررسی SKYRoN در جریان کار خودتان، بتای ۱۴روزه را درخواست کنید. فقط یک ابزار می‌خواهید؟ ماژول‌های موردنیازتان را انتخاب کنید.</p><div class="trial-summary"><span class="trial-number" data-i18n="trialNumber">۱۴</span><div><strong data-i18n="trialTitle">روز برای آشنایی با مجموعه</strong><span data-i18n="trialNote">دسترسی پس از بررسی درخواست و هماهنگی فعال می‌شود.</span></div></div><div class="contact-direct"><span data-i18n="directQuestion">پرسشی پیش از شروع دارید؟</span><a href="mailto:shahin.ma49@gmail.com" class="mono" dir="ltr">shahin.ma49@gmail.com <span aria-hidden="true">↗</span></a></div></div>
+      <div class="access-copy reveal"><span class="section-number mono">04 / Request for Access</span><div class="beta-badge"><span class="status-dot"></span><span data-i18n="betaBadge">درخواست دسترسی</span></div><h2><span data-i18n="accessTitle1">با پروژهٔ بعدی،</span><br><span class="accent-text" data-i18n="accessTitle2">شروع کنید.</span></h2><p class="access-description" data-i18n="accessIntro">برای بررسی SKYRoN در جریان کار خودتان، بتای ۱۴روزه را درخواست کنید. فقط یک ابزار می‌خواهید؟ ماژول‌های موردنیازتان را انتخاب کنید.</p><div class="trial-summary"><span class="trial-number" data-i18n="trialNumber">۱۴</span><div><strong data-i18n="trialTitle">روز برای آشنایی با مجموعه</strong><span data-i18n="trialNote">دسترسی پس از بررسی درخواست و هماهنگی فعال می‌شود.</span></div></div><div class="contact-direct"><span data-i18n="directQuestion">پرسشی پیش از شروع دارید؟</span><a href="mailto:shahin.ma49@gmail.com" class="mono" dir="ltr">shahin.ma49@gmail.com <span aria-hidden="true">↗</span></a></div></div>
       <div class="access-form-card reveal">
         <form id="requestForm" action="https://formspree.io/f/xjywwrdg" method="POST" novalidate>
           <input type="hidden" name="_subject" value="SKYRoN — 14-day beta / module request"><input type="hidden" name="language" id="formLanguage" value="fa"><input type="hidden" name="request_type" id="requestType" value="14-day trial license request"><div class="honeypot" aria-hidden="true"><label for="_gotcha">Leave empty</label><input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off"></div>
@@ -160,11 +161,11 @@
     <section class="faq-section" id="faq"><div class="container faq-layout"><div><span class="section-number mono">GOOD TO KNOW</span><h2 data-i18n="faqTitle">پیش از شروع</h2></div><div class="faq-list"><details><summary><span data-i18n="faq1Q">دسترسی بتا چگونه فعال می‌شود؟</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq1A">فرم درخواست را تکمیل کنید. پس از بررسی، اطلاعات مربوط به نصب، شرایط دسترسی و شروع دورهٔ ۱۴روزه از طریق ایمیل با شما هماهنگ می‌شود. ارسال فرم به‌تنهایی به معنی فعال شدن دسترسی نیست.</p></details><details><summary><span data-i18n="faq2Q">آیا می‌توانم فقط یک ماژول را درخواست کنم؟</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq2A">بله. گزینهٔ «ماژول انتخابی» را در فرم انتخاب کنید و یک یا چند ماژول موردنیاز را مشخص کنید. دربارهٔ دسترسی و شرایط همان ماژول‌ها با شما هماهنگ خواهد شد.</p></details><details><summary><span data-i18n="faq3Q">آیا این وب‌سایت خودِ نرم‌افزار است؟</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq3A">خیر. این صفحه برای معرفی SKYRoN و ثبت درخواست است. SKYRoN یک نرم‌افزار دسکتاپ ویندوزی است. اتصال به SAP2000 یا SAFE به نصب سازگار و تنظیمات محیط کاری نیاز دارد.</p></details><details><summary><span data-i18n="faq4Q">آیا خروجی‌ها نیاز به بررسی مهندسی دارند؟</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq4A">بله. مسئولیت تطبیق فرضیات، ورودی‌ها، ضوابط و خروجی‌ها با پروژه بر عهدهٔ مهندس است. امکانات دستیار AI نیز تابع تنظیمات و ابزارهای فعال نسخهٔ مورد استفاده هستند.</p></details></div></div></section>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="#top" aria-label="SKYRoN"><svg class="brand-mark"><use href="#mark"/></svg><span class="brand-word" dir="ltr">SKYRoN<span class="brand-sub">STRUCTURAL ENGINEERING</span></span></a><p data-i18n="footerStatement">ابزارهای مستقل. جریان کار پیوسته.</p><a class="back-top text-link" href="#top"><span data-i18n="backTop">بازگشت به بالا</span><span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><span dir="ltr">© <span id="year">2026</span> SKYRoN.</span><span data-i18n="footerDisclaimer">نام محصولات SAP2000 و SAFE متعلق به صاحبان علائم آن‌هاست؛ ذکر آن‌ها به معنی تأیید یا وابستگی نیست.</span><a href="https://www.linkedin.com/company/skyron-software/" target="_blank" rel="noopener noreferrer" data-i18n="companyLinkedin">LinkedIn شرکت SKYRoN ↗</a><a href="mailto:shahin.ma49@gmail.com" data-i18n="contactUs">تماس با ما ↗</a></div></div></footer>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="#top" aria-label="SKYRoN"><svg class="brand-mark"><use href="#mark"/></svg><span class="brand-word" dir="ltr">SKYRoN<span class="brand-sub">STRUCTURAL ENGINEERING</span></span></a><a class="back-top text-link" href="#top"><span data-i18n="backTop">بازگشت به بالا</span><span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><span dir="ltr">© <span id="year">2026</span> SKYRoN.</span><span data-i18n="footerDisclaimer">نام محصولات SAP2000 و SAFE متعلق به صاحبان علائم آن‌هاست؛ ذکر آن‌ها به معنی تأیید یا وابستگی نیست.</span><a href="https://www.linkedin.com/company/skyron-software/" target="_blank" rel="noopener noreferrer" data-i18n="companyLinkedin">LinkedIn شرکت SKYRoN ↗</a><a href="mailto:shahin.ma49@gmail.com" data-i18n="contactUs">تماس با ما ↗</a></div></div></footer>
 
   <dialog id="moduleDialog" class="module-dialog"><button type="button" class="dialog-close" data-close-dialog aria-label="بستن" data-i18n-aria="close"><svg class="icon"><use href="#close"/></svg></button><div id="moduleDialogContent"></div></dialog>
   <dialog id="screenshotDialog" class="screenshot-dialog" aria-label="تصویر محیط نرم‌افزار SKYRoN" data-i18n-aria="workspaceImageTitle"><button type="button" class="dialog-close" data-close-dialog aria-label="بستن" data-i18n-aria="close"><svg class="icon"><use href="#close"/></svg></button><img src="assets/skyron-workspace.webp" width="1600" height="989" alt="محیط واقعی SKYRoN" data-i18n-alt="screenshotAlt"></dialog>
   <noscript><div class="noscript-notice">برای تغییر زبان، مدل متحرک و ارسال فرم، JavaScript را فعال کنید. برای درخواست دسترسی می‌توانید به <a href="mailto:shahin.ma49@gmail.com">shahin.ma49@gmail.com</a> ایمیل بزنید.</div></noscript>
-  <script defer src="site-enhancements.js?v=6"></script>
+  <script defer src="site-enhancements.js?v=9"></script>
 </body>
 </html>
