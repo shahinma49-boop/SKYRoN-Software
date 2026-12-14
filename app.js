@@ -334,10 +334,7 @@
     syncRequestType(); $('#successState').hidden = true; form.hidden = false; $('#fullName').focus();
   });
   syncRequestType();
-  let initialLanguage = new URLSearchParams(location.search).get('lang');
-  if (!['fa', 'en'].includes(initialLanguage)) {
-    try { initialLanguage = localStorage.getItem('skyron-language'); } catch { /* Language preference is optional. */ }
-  }
+  const initialLanguage = 'en';
   Object.assign(en, {
     plantDiagramAlt:'Isometric oil and gas complex with storage tanks on ring-wall foundations, process columns, pipe racks, plant buildings and electrical substation',
     plantMapLabel:'OIL & GAS STRUCTURES', conceptOnly:'CONCEPT RENDER · NOT ANALYSIS DATA',
@@ -390,7 +387,7 @@
   Object.assign(fa, {trialDays:'۱۴',stepChip1:'انتخاب / ورودی',stepChip2:'پیش‌نمایش / نگاشت',stepChip3:'تأیید / انتقال'});
   Object.assign(en, {feedbackTitle:'Have an idea to make SKYRoN more useful?',feedbackCopy:'Suggest a practical tool, a new feature, or a way to improve your workflow. If your suggestion is reviewed and added to SKYRoN, you’ll receive three months of free subscription.',feedbackCta:'Share an idea with Shahin',companyLinkedin:'SKYRoN on LinkedIn ↗'});
   Object.assign(fa, {feedbackTitle:'برای بهتر شدن SKYRoN ایده‌ای داری؟',feedbackCopy:'اگر ابزار کاربردی، قابلیت تازه یا راهی برای ساده‌ترشدن کار با نرم‌افزار به ذهنت می‌رسد، برایم بنویس. پیشنهادهایی که پس از بررسی به SKYRoN اضافه شوند، سه ماه اشتراک رایگان دارند.',feedbackCta:'فرستادن پیشنهاد برای شاهین',companyLinkedin:'لینکدین SKYRoN ↗'});
-  applyLanguage(initialLanguage || 'en');
+  applyLanguage(initialLanguage);
   $('#year').textContent = String(new Date().getFullYear());
 
 })();
